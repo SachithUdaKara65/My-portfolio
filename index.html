@@ -14,12 +14,15 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=23" />
+    <link rel="stylesheet" href="styles.css?v=43" />
   </head>
   <body>
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Go to homepage">SU<span>.</span></a>
       <nav id="site-menu" class="site-nav" aria-label="Main navigation">
+        <a href="#skills">Skills</a>
+        <a href="#technologies">Technologies</a>
+        <a href="#services">Services</a>
         <a href="#work">Work</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
@@ -59,13 +62,165 @@
         </div>
       </section>
 
+      <section id="skills" class="skills-section content-section section-shell" aria-labelledby="skills-title">
+        <div class="skills-intro reveal">
+          <p class="eyebrow">What I work with</p>
+          <h2 id="skills-title">My <em>Skills.</em></h2>
+          <p>A practical toolkit for building thoughtful, reliable digital products from frontend to deployment.</p>
+        </div>
+        <div class="skills-carousel reveal reveal-delay-1" role="region" aria-label="Skill categories">
+          <div class="skills-grid" id="skills-track">
+            <article class="skill-card">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-7-2 6" /></svg>
+              </span>
+              <h3>Programming Languages</h3>
+              <ul class="skill-tags">
+                <li>JavaScript</li><li>Java</li><li>PHP</li><li>C</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" /><path d="M4 9h16M9 9v11" /></svg>
+              </span>
+              <h3>Frontend Development</h3>
+              <ul class="skill-tags">
+                <li>React.js</li><li>Next.js</li><li>React Native</li><li>CSS</li><li>Tailwind CSS</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4l-4.8 4.8a2 2 0 0 0 2.8 2.8l4.8-4.8a5 5 0 0 0 6.4-6.4l-3 3-2.8-2.8 3-3Z" /></svg>
+              </span>
+              <h3>Backend Development</h3>
+              <ul class="skill-tags">
+                <li>Spring Boot</li><li>Node.js</li><li>Express.js</li><li>REST APIs</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Z" /><path d="m19 14 .8 2.2L22 17l-2.2.8L19 20l-.8-2.2L16 17l2.2-.8L19 14ZM5 3l.6 1.4L7 5l-1.4.6L5 7l-.6-1.4L3 5l1.4-.6L5 3Z" /></svg>
+              </span>
+              <h3>Databases &amp; DevOps</h3>
+              <ul class="skill-tags">
+                <li>MySQL</li><li>MongoDB</li><li>Supabase</li><li>Azure</li><li>Vercel</li><li>Git</li><li>GitHub</li>
+              </ul>
+            </article>
+          </div>
+          <div class="skills-carousel-controls">
+            <button class="skills-carousel-button" id="skills-previous" type="button" aria-label="Previous skill card" aria-controls="skills-track" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
+            </button>
+            <button class="skills-carousel-button" id="skills-autoplay" type="button" aria-label="Pause automatic sliding">
+              <svg class="skills-pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3v14H7zM14 5h3v14h-3z" /></svg>
+              <svg class="skills-play-icon" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M8 5v14l11-7z" /></svg>
+            </button>
+            <button class="skills-carousel-button" id="skills-next" type="button" aria-label="Next skill card" aria-controls="skills-track">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="technologies" class="tech-stack-section content-section section-shell" aria-labelledby="tech-stack-title">
+        <h2 class="tech-stack-title" id="tech-stack-title">Technologies I work with</h2>
+        <ul class="tech-stack-grid">
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">Java</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">JavaScript</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.simpleicons.org/php/777BB4" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">PHP</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.simpleicons.org/c/A8B9CC" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">C</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">React</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.simpleicons.org/nextdotjs/FFFFFF" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">Next.js</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">React Native</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.simpleicons.org/springboot/6DB33F" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">Spring Boot</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">Node.js</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.simpleicons.org/express/FFFFFF" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">Express.js</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">Tailwind CSS</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">CSS</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">MySQL</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.simpleicons.org/mongodb/47A248" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">MongoDB</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.simpleicons.org/supabase/3FCF8E" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">Supabase</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/azure/azure-original.svg" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">Azure</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.simpleicons.org/vercel/FFFFFF" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">Vercel</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.simpleicons.org/git/F05032" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">Git</span></li>
+          <li class="tech-item reveal"><span class="tech-mark"><img src="https://cdn.simpleicons.org/github/FFFFFF" alt="" loading="lazy" decoding="async" /></span><span class="tech-name">GitHub</span></li>
+        </ul>
+      </section>
+
+      <section id="services" class="services-section content-section section-shell" aria-labelledby="services-title">
+        <div class="services-heading reveal">
+          <h2 id="services-title"><em>Services</em></h2>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4m8-8 4 4-4 4" /></svg>
+            </span>
+            <h3>Full-Stack Development</h3>
+            <p>Building end-to-end web applications with React, Next.js, Spring Boot, and Node.js.</p>
+          </article>
+          <article class="service-card reveal reveal-delay-1">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" /><path d="M4 9h16M9 9v11" /></svg>
+            </span>
+            <h3>Backend &amp; API Architecture</h3>
+            <p>Designing REST APIs and microservice backends with secure authentication and reliable data layers.</p>
+          </article>
+          <article class="service-card reveal reveal-delay-2">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Z" /><path d="m19 14 .8 2.2L22 17l-2.2.8L19 20l-.8-2.2L16 17l2.2-.8L19 14ZM5 3l.6 1.4L7 5l-1.4.6L5 7l-.6-1.4L3 5l1.4-.6L5 3Z" /></svg>
+            </span>
+            <h3>AI &amp; Machine Learning</h3>
+            <p>Building intelligent matching, predictive analytics, and AI-assisted workflows for practical products.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2" /><path d="M10 18.5h4" /></svg>
+            </span>
+            <h3>Responsive &amp; Clean Design</h3>
+            <p>Creating clear, accessible interfaces that adapt smoothly across screen sizes and devices.</p>
+          </article>
+        </div>
+      </section>
+
       <section id="work" class="section-shell content-section">
         <div class="section-heading reveal">
           <h2>Ideas turned into <em>impact.</em></h2>
         </div>
         <div class="project-grid">
           <article class="project-card project-featured reveal">
-            <div class="project-art art-orange"><span>01</span><div class="art-window">BID<span>+</span></div></div>
+            <div class="project-art art-pink" aria-hidden="true">
+              <span>01</span>
+              <div class="auction-preview">
+                <div class="auction-toolbar"><b>LIVE AUCTION</b><i></i></div>
+                <div class="auction-vehicle">
+                  <svg viewBox="0 0 320 130"><path d="m52 82 12-29c4-10 12-16 24-18l29-5 25-24c7-7 15-10 25-10h48c13 0 23 6 30 17l24 37 22 8c8 3 13 10 13 19v18H43V93c0-5 3-9 9-11Z" /><circle cx="92" cy="96" r="18" /><circle cx="255" cy="96" r="18" /></svg>
+                </div>
+                <div class="auction-details"><span><small>VEHICLE LOT</small><strong>Place your bid</strong></span><b>↗</b></div>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-type">Full-stack web application · 2026</p>
+              <h3>Bidding Web App</h3>
+              <p>A marketplace experience that makes online vehicle bidding clear, focused, and engaging.</p>
+              <a class="project-link" href="https://github.com/SachithUdaKara65/Bidding-Web-App" target="_blank" rel="noreferrer">To GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card reveal reveal-delay-1">
+            <div class="project-art art-orange" aria-hidden="true">
+              <span>02</span>
+              <div class="ride-preview">
+                <div class="ride-map">
+                  <i class="map-road map-road-one"></i><i class="map-road map-road-two"></i>
+                  <i class="ride-route"></i><i class="map-pin map-pin-start"></i><i class="map-pin map-pin-end"></i>
+                  <span class="map-label map-label-start">Pickup</span><span class="map-label map-label-end">Drop-off</span>
+                </div>
+                <div class="ride-sheet">
+                  <strong>Choose your ride</strong>
+                  <div class="ride-option"><i></i><span>City ride<small>Comfortable pickup</small></span><b>›</b></div>
+                </div>
+              </div>
+            </div>
             <div class="project-info">
               <p class="project-type">Web application · 2026</p>
               <h3>Ride Share Platform</h3>
@@ -73,8 +228,18 @@
               <a class="project-link" href="https://github.com/SachithUdaKara65/AD-RIde-Link" target="_blank" rel="noreferrer">To GitHub <span aria-hidden="true">↗</span></a>
             </div>
           </article>
-          <article class="project-card reveal reveal-delay-1">
-            <div class="project-art art-lilac"><span>02</span><div class="art-orbit"></div></div>
+          <article class="project-card reveal reveal-delay-2">
+            <div class="project-art art-lilac" aria-hidden="true">
+              <span>03</span>
+              <div class="vehicle-preview">
+                <div class="preview-toolbar"><i></i><i></i><i></i><span>VEHICLE MATCH</span></div>
+                <div class="vehicle-image">
+                  <svg viewBox="0 0 320 130"><path d="m52 82 12-29c4-10 12-16 24-18l29-5 25-24c7-7 15-10 25-10h48c13 0 23 6 30 17l24 37 22 8c8 3 13 10 13 19v18H43V93c0-5 3-9 9-11Z" /><circle cx="92" cy="96" r="18" /><circle cx="255" cy="96" r="18" /></svg>
+                  <span class="vehicle-glow"></span>
+                </div>
+                <div class="vehicle-details"><span><strong>Vehicle listing</strong><small>Compare with market insights</small></span><b>AI<br />INSIGHT</b></div>
+              </div>
+            </div>
             <div class="project-info">
               <p class="project-type">MERN stack · 2026</p>
               <h3>Intelligent Vehicle Seller</h3>
@@ -82,8 +247,17 @@
               <a class="project-link" href="https://github.com/eranjanaWR/ivser" target="_blank" rel="noreferrer">To GitHub <span aria-hidden="true">↗</span></a>
             </div>
           </article>
-          <article class="project-card reveal reveal-delay-2">
-            <div class="project-art art-blue"><span>03</span><div class="art-stack">CREATE<br />WITH<br />INTENT</div></div>
+          <article class="project-card reveal">
+            <div class="project-art art-blue" aria-hidden="true">
+              <span>04</span>
+              <div class="clinic-phone">
+                <div class="phone-status"><span>9:41</span><i></i></div>
+                <div class="clinic-heading"><small>WELCOME</small><strong>Find a doctor</strong></div>
+                <div class="doctor-card"><i>+</i><span><strong>Doctor profile</strong><small>Available specialist</small></span><b>›</b></div>
+                <div class="appointment-heading">Choose a time</div>
+                <div class="appointment-slots"><i>09:30</i><i class="selected-slot">10:30</i><i>11:00</i></div>
+              </div>
+            </div>
             <div class="project-info">
               <p class="project-type">Mobile application · 2026</p>
               <h3>E-Channeling Mobile App</h3>
@@ -91,8 +265,20 @@
               <a class="project-link" href="https://github.com/eranjanaWR/E-chanelling-mobile-app" target="_blank" rel="noreferrer">To GitHub <span aria-hidden="true">↗</span></a>
             </div>
           </article>
-          <article class="project-card reveal">
-            <div class="project-art art-mint"><span>04</span><div class="art-dashboard"><i></i><i></i><i></i><b></b></div></div>
+          <article class="project-card reveal-delay-1 reveal">
+            <div class="project-art art-mint" aria-hidden="true">
+              <span>05</span>
+              <div class="cinema-preview">
+                <div class="cinema-screen"><i></i><strong>SELECT YOUR SEATS</strong></div>
+                <div class="seat-layout">
+                  <div><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  <div><i></i><i class="seat-taken"></i><i></i><i></i><i class="seat-selected"></i><i></i></div>
+                  <div><i></i><i></i><i></i><i class="seat-taken"></i><i></i><i></i></div>
+                  <div><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+                <div class="cinema-footer"><span>Seat selection</span><b>Continue <i>↗</i></b></div>
+              </div>
+            </div>
             <div class="project-info">
               <p class="project-type">Servlet project · 2024</p>
               <h3>Movie Booking System</h3>
@@ -100,22 +286,23 @@
               <a class="project-link" href="https://github.com/SachithUdaKara65/Movie-Booking-System" target="_blank" rel="noreferrer">To GitHub <span aria-hidden="true">↗</span></a>
             </div>
           </article>
-          <article class="project-card reveal reveal-delay-1">
-            <div class="project-art art-yellow"><span>05</span><div class="art-device">GO<br /><em>FURTHER</em></div></div>
+          <article class="project-card reveal reveal-delay-2">
+            <div class="project-art art-yellow" aria-hidden="true">
+              <span>06</span>
+              <div class="hotel-preview">
+                <div class="hotel-room-scene">
+                  <div class="hotel-window"><i></i><i></i></div>
+                  <div class="hotel-lamp"></div><div class="hotel-bed"><i></i></div>
+                  <b>ROOM PREVIEW</b>
+                </div>
+                <div class="hotel-details"><span><strong>Find your stay</strong><small>Explore available rooms</small></span><i>↗</i></div>
+              </div>
+            </div>
             <div class="project-info">
               <p class="project-type">Spring Boot project · 2025</p>
               <h3>Hotel Room Reservation</h3>
               <p>A Spring Boot reservation platform that lets guests browse rooms by category and book their stay.</p>
               <a class="project-link" href="https://github.com/SachithUdaKara65/Hotel-Room-Reservation-System" target="_blank" rel="noreferrer">To GitHub <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-          <article class="project-card reveal reveal-delay-2">
-            <div class="project-art art-pink"><span>06</span><div class="art-mark">S<span>+</span></div></div>
-            <div class="project-info">
-              <p class="project-type">Full-stack web application · 2025</p>
-              <h3>Bidding Web App</h3>
-              <p>A marketplace experience that makes online vehicle bidding clear, focused, and engaging.</p>
-              <a class="project-link" href="https://github.com/SachithUdaKara65/Bidding-Web-App" target="_blank" rel="noreferrer">To GitHub <span aria-hidden="true">↗</span></a>
             </div>
           </article>
         </div>
@@ -180,6 +367,52 @@
         </a>
       </div>
     </footer>
-    <script src="script.js?v=3"></script>
+    <aside class="assistive-widget" id="assistive-widget" aria-label="Assistive tools">
+      <div class="assistive-menu" id="assistive-menu" role="region" aria-label="Quick actions" hidden>
+        <div class="assistive-menu-header">
+          <strong>Quick tools</strong>
+          <button class="assistive-close" type="button" aria-label="Close assistive menu">&times;</button>
+        </div>
+        <button class="assistive-menu-action" type="button" data-assistive-action="top">Back to top</button>
+        <nav class="assistive-section-nav" aria-label="Jump to section">
+          <span class="assistive-menu-label">Jump to section</span>
+          <a href="#skills">Skills</a>
+          <a href="#technologies">Technologies</a>
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+        </nav>
+        <a class="assistive-menu-action" href="#contact">Contact</a>
+        <button class="assistive-menu-action assistive-theme-toggle" type="button" role="switch" aria-checked="false">
+          Light theme
+        </button>
+        <div class="assistive-text-size" aria-label="Text size controls">
+          <span class="assistive-menu-label">Text size</span>
+          <div class="assistive-size-buttons">
+            <button type="button" data-assistive-action="text-decrease" aria-label="Decrease text size">A−</button>
+            <button type="button" data-assistive-action="text-reset" aria-label="Reset text size">Reset</button>
+            <button type="button" data-assistive-action="text-increase" aria-label="Increase text size">A+</button>
+          </div>
+        </div>
+      </div>
+      <button
+        class="assistive-toggle"
+        id="assistive-toggle"
+        type="button"
+        aria-label="Open assistive menu"
+        aria-expanded="false"
+        aria-controls="assistive-menu"
+        title="Open assistive menu; drag to move"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" />
+          <circle cx="12" cy="8" r="1.15" />
+          <circle cx="8.5" cy="12" r="1.15" />
+          <circle cx="15.5" cy="12" r="1.15" />
+          <circle cx="12" cy="16" r="1.15" />
+        </svg>
+      </button>
+    </aside>
+    <script src="script.js?v=8"></script>
   </body>
 </html>
