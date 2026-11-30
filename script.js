@@ -198,12 +198,9 @@ const skillCards = [...skillsTrack.querySelectorAll(".skill-card")];
 const skillsCarouselMedia = window.matchMedia("(max-width: 760px)");
 const previousSkillButton = document.getElementById("skills-previous");
 const nextSkillButton = document.getElementById("skills-next");
-const autoplaySkillButton = document.getElementById("skills-autoplay");
-const pauseSkillsIcon = autoplaySkillButton.querySelector(".skills-pause-icon");
-const playSkillsIcon = autoplaySkillButton.querySelector(".skills-play-icon");
 let skillsAutoplayTimer = null;
 let skillsAutoplayDirection = 1;
-let skillsAutoplayEnabled = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const skillsAutoplayEnabled = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 let skillsCarouselPointerOver = false;
 let skillsCarouselFocusWithin = false;
 
@@ -244,15 +241,8 @@ const updateSkillsAutoplay = () => {
     skillsAutoplayTimer = null;
   }
 
-  pauseSkillsIcon.hidden = !skillsAutoplayEnabled;
-  playSkillsIcon.hidden = skillsAutoplayEnabled;
-  autoplaySkillButton.setAttribute(
-    "aria-label",
-    skillsAutoplayEnabled ? "Pause automatic sliding" : "Resume automatic sliding"
-  );
-
   if (skillsCarouselMedia.matches && skillsAutoplayEnabled && !skillsCarouselPointerOver && !skillsCarouselFocusWithin && !document.hidden) {
-    skillsAutoplayTimer = window.setInterval(advanceSkillsCarousel, 5000);
+    skillsAutoplayTimer = window.setInterval(advanceSkillsCarousel, 3000);
   }
 };
 
@@ -277,13 +267,6 @@ const updateSkillsCarouselMode = () => {
   updateSkillsAutoplay();
 };
 
-const setSkillsAutoplay = (isEnabled) => {
-  skillsAutoplayEnabled = isEnabled;
-  skillsCarouselPointerOver = false;
-  skillsCarouselFocusWithin = false;
-  updateSkillsAutoplay();
-};
-
 previousSkillButton.addEventListener("click", () => {
   skillsAutoplayDirection = -1;
   scrollSkillCards(-1);
@@ -291,9 +274,6 @@ previousSkillButton.addEventListener("click", () => {
 nextSkillButton.addEventListener("click", () => {
   skillsAutoplayDirection = 1;
   scrollSkillCards(1);
-});
-autoplaySkillButton.addEventListener("click", () => {
-  setSkillsAutoplay(!skillsAutoplayEnabled);
 });
 skillsCarousel.addEventListener("pointerenter", () => {
   skillsCarouselPointerOver = true;
