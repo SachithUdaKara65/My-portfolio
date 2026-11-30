@@ -1,6 +1,40 @@
 document.body.classList.add("js");
 document.getElementById("year").textContent = new Date().getFullYear();
 
+const goatCounterSite = "https://sachithudakara.goatcounter.com";
+const profileVisitCounter = document.getElementById("profile-visit-counter");
+const profileVisitCount = document.getElementById("profile-visit-count");
+
+if (goatCounterSite) {
+  const counterSiteUrl = goatCounterSite.replace(/\/+$/, "");
+  const counterScript = document.createElement("script");
+  counterScript.async = true;
+  counterScript.src = "https://gc.zgo.at/count.js";
+  counterScript.dataset.goatcounter = `${counterSiteUrl}/count`;
+  profileVisitCounter.hidden = false;
+
+  counterScript.addEventListener("load", async () => {
+    try {
+      const response = await fetch(`${counterSiteUrl}/counter/TOTAL.json`);
+      if (!response.ok) throw new Error(`Counter request failed with status ${response.status}`);
+
+      const { count } = await response.json();
+      if (typeof count !== "string") throw new Error("Counter response did not contain a formatted count");
+      profileVisitCount.textContent = count;
+    } catch (error) {
+      console.error("Could not load the profile visit count.", error);
+      profileVisitCount.textContent = "Unavailable";
+    }
+  });
+
+  counterScript.addEventListener("error", () => {
+    console.error("Could not load the GoatCounter tracking script.");
+    profileVisitCount.textContent = "Unavailable";
+  });
+
+  document.head.append(counterScript);
+}
+
 const siteHeader = document.querySelector(".site-header");
 const menuToggle = document.querySelector(".menu-toggle");
 const siteMenu = document.getElementById("site-menu");
