@@ -14,16 +14,19 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=18" />
+    <link rel="stylesheet" href="styles.css?v=22" />
   </head>
   <body>
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Go to homepage">SU<span>.</span></a>
-      <nav class="site-nav" aria-label="Main navigation">
+      <nav id="site-menu" class="site-nav" aria-label="Main navigation">
         <a href="#work">Work</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="site-menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
       <a class="header-link" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
     </header>
 
@@ -177,6 +180,6 @@
         </a>
       </div>
     </footer>
-    <script src="script.js?v=2"></script>
+    <script src="script.js?v=3"></script>
   </body>
 </html>
