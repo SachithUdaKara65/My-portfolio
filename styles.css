@@ -107,10 +107,12 @@ h2 { margin: 0; font-size: clamp(2.4rem, 4vw, 4rem); line-height: 1.05; letter-s
   .portrait-placeholder { width: min(210px, 65vw); }
   .hero-media { position: relative; inset: auto; width: 100%; aspect-ratio: 16 / 9; flex: none; }
   .hero-video { object-fit: cover; object-position: center; }
-  .video-hero-content { width: 100%; flex-direction: column; align-items: stretch; padding: 14px 12px 0; }
-  .profile-actions { width: 100%; gap: 8px; padding: 10px 0 16px; }
-  .hero .button { justify-content: center; gap: clamp(7px, 2.4vw, 10px); padding: clamp(9px, 2.8vw, 11px) clamp(8px, 3vw, 12px); font-size: clamp(.68rem, 3vw, .72rem); }
-  .profile-actions .button { flex: 1; min-width: 0; }
+  .video-hero-content { width: 100%; flex-direction: column; align-items: stretch; padding: 14px 12px 16px; }
+  .profile-actions { display: grid; width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 8px 0 0; }
+  .hero .button { position: relative; width: 100%; min-height: 46px; justify-content: center; gap: 0; padding: 0 34px 0 14px; border-radius: 4px; font-size: .75rem; }
+  .hero .button span { position: absolute; right: 14px; }
+  .profile-actions .button-primary { color: #f2f2f2; border: 1px solid #555; background: #242424; }
+  .profile-actions .button:hover { color: #fff; border-color: var(--accent); background: var(--accent); }
   .section-heading { display: block; }
   .section-heading h2 { margin-top: 0; }
   .project-grid { grid-template-columns: minmax(0, 1fr); gap: 44px; }
